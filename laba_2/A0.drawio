@@ -1,0 +1,97 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.5">
+  <diagram name="Страница — 1" id="81DjTX1Zt05AeOksZ2re">
+    <mxGraphModel dx="1053" dy="554" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LOxP8aFsU5h4RWgLrdqV-2" value="&lt;span style=&quot;font-size:14.0pt;mso-bidi-font-size:&amp;lt;br/&amp;gt;11.0pt;font-family:&amp;quot;Times New Roman&amp;quot;,serif;mso-fareast-font-family:Calibri;&amp;lt;br/&amp;gt;mso-fareast-theme-font:minor-latin;mso-bidi-theme-font:minor-bidi;mso-font-kerning:&amp;lt;br/&amp;gt;0pt;mso-ligatures:none;mso-ansi-language:RU;mso-fareast-language:EN-US;&amp;lt;br/&amp;gt;mso-bidi-language:AR-SA&quot; lang=&quot;RU&quot;&gt;Web-приложение «Гитарный блокнот»&amp;nbsp;&lt;/span&gt;" style="html=1;whiteSpace=wrap;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="340" y="160" width="180" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="LOxP8aFsU5h4RWgLrdqV-7" value="&lt;font style=&quot;font-size: 11px;&quot;&gt;А0&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="486" y="230" width="40" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="LOxP8aFsU5h4RWgLrdqV-9" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="434.6" y="50" as="sourcePoint" />
+            <mxPoint x="434.6" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LOxP8aFsU5h4RWgLrdqV-10" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="360" as="sourcePoint" />
+            <mxPoint x="400" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LOxP8aFsU5h4RWgLrdqV-11" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="457" y="360" as="sourcePoint" />
+            <mxPoint x="457" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LOxP8aFsU5h4RWgLrdqV-12" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="220" y="201" as="sourcePoint" />
+            <mxPoint x="340" y="201" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LOxP8aFsU5h4RWgLrdqV-13" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="520" y="184.67000000000002" as="sourcePoint" />
+            <mxPoint x="640" y="184.67000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LOxP8aFsU5h4RWgLrdqV-14" value="&lt;span style=&quot;font-size: 11px;&quot;&gt;Данные пользователей&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="220" y="170" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="LOxP8aFsU5h4RWgLrdqV-16" value="Правила платформы" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="440" y="85" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="LOxP8aFsU5h4RWgLrdqV-18" value="СУБД" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="451" y="283" width="60" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="LOxP8aFsU5h4RWgLrdqV-19" value="Веб-приложение" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="301" y="293" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="LOxP8aFsU5h4RWgLrdqV-20" value="Песни" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="511" y="150" width="134" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="B4uhc27GCkQM_V1Nj2vl-6" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="418" y="50" as="sourcePoint" />
+            <mxPoint x="418" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B4uhc27GCkQM_V1Nj2vl-7" value="Политика безопасности" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="330" y="85" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="B4uhc27GCkQM_V1Nj2vl-8" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="520" y="225.67000000000002" as="sourcePoint" />
+            <mxPoint x="640" y="225.67000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B4uhc27GCkQM_V1Nj2vl-9" value="Альбомы" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="520" y="190" width="134" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="B4uhc27GCkQM_V1Nj2vl-10" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="521" y="160.00000000000003" as="sourcePoint" />
+            <mxPoint x="641" y="160.00000000000003" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B4uhc27GCkQM_V1Nj2vl-11" value="Аккорды" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="517" y="124" width="134" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="B4uhc27GCkQM_V1Nj2vl-12" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="520" y="247" as="sourcePoint" />
+            <mxPoint x="640" y="247" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B4uhc27GCkQM_V1Nj2vl-13" value="Стиль игры" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="517" y="236" width="134" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
